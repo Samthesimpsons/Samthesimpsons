@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Samuel Sim! 👋</h1>
+<h1 align="center">Hi, I'm Samuel Sim (Samoo)! 👋</h1>
 <h3 align="center">Statistics and machine learning nerd</h3>
 
 ## 🙋 About me
