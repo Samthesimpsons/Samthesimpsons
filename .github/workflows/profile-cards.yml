@@ -1,4 +1,4 @@
-# Builds the stats, top languages, and streak cards as SVG files in profile/.
+# Builds the top languages and streak cards as SVG files in profile/.
 # The README shows these files, so the cards do not depend on a public card server.
 name: Update profile cards
 
@@ -21,15 +21,6 @@ jobs:
       - uses: actions/checkout@v6
 
       # fail_on_error stops the job before the commit step, so a failed fetch keeps the last good card.
-      - name: Generate stats card
-        uses: stats-organization/github-readme-stats-action@v2
-        with:
-          card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&theme=tokyonight&hide_border=true
-          path: profile/stats.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
-          fail_on_error: "true"
-
       - name: Generate top languages card
         uses: stats-organization/github-readme-stats-action@v2
         with:
